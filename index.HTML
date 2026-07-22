@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>공무원 인사교류 활성화 및 채용제도 개선 입법예고 | 인사교류·채용제도 보도자료</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F4F6F3;
+    --paper-raised:#FFFFFF;
+    --ink:#1E2A3C;
+    --ink-soft:#5B6472;
+    --line:#D8DED6;
+    --seal:#B4382E;
+    --seal-soft:#B4382E1a;
+    --brass:#A9884F;
+    --brass-soft:#A9884F26;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    background-image:
+      radial-gradient(circle at 100% 0%, rgba(169,136,79,0.06), transparent 45%),
+      radial-gradient(circle at 0% 100%, rgba(180,56,46,0.05), transparent 40%);
+    color:var(--ink);
+    font-family:'Noto Sans KR', sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{
+    max-width:920px;
+    margin:0 auto;
+    padding:0 24px 80px;
+  }
+
+  /* ===== Masthead ===== */
+  .masthead{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:28px 0 18px;
+    border-bottom:1px solid var(--line);
+    margin-bottom:0;
+  }
+  .masthead .org{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    letter-spacing:0.08em;
+    color:var(--ink-soft);
+  }
+  .masthead .org strong{
+    color:var(--ink);
+    font-weight:600;
+  }
+  .masthead .doc-id{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    color:var(--ink-soft);
+    text-align:right;
+    line-height:1.5;
+  }
+  .masthead .doc-id .code{
+    color:var(--seal);
+    font-weight:600;
+  }
+
+  /* ===== Hero ===== */
+  .hero{
+    padding:52px 0 36px;
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    letter-spacing:0.12em;
+    color:var(--seal);
+    margin-bottom:18px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px;
+    height:1px;
+    background:var(--seal);
+    display:inline-block;
+  }
+  h1{
+    font-family:'Noto Serif KR', serif;
+    font-weight:700;
+    font-size:clamp(28px, 4.2vw, 44px);
+    line-height:1.32;
+    margin:0 0 28px;
+    letter-spacing:-0.01em;
+  }
+  .highlight-box{
+    background:var(--paper-raised);
+    border:1px solid var(--line);
+    border-left:3px solid var(--brass);
+    border-radius:2px;
+    padding:22px 26px;
+  }
+  .highlight-box ul{
+    margin:0;
+    padding:0;
+    list-style:none;
+  }
+  .highlight-box li{
+    position:relative;
+    padding:10px 0 10px 22px;
+    font-size:15px;
+    color:var(--ink);
+  }
+  .highlight-box li + li{
+    border-top:1px dashed var(--line);
+  }
+  .highlight-box li::before{
+    content:"·";
+    position:absolute;
+    left:0;
+    color:var(--brass);
+    font-weight:700;
+    font-size:20px;
+    top:6px;
+  }
+  .highlight-box li strong{
+    font-weight:600;
+  }
+
+  /* ===== Sections ===== */
+  .sections{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:28px;
+    margin-top:56px;
+  }
+  @media (max-width:720px){
+    .sections{grid-template-columns:1fr;}
+  }
+  .section-card{
+    background:var(--paper-raised);
+    border:1px solid var(--line);
+    border-radius:3px;
+    padding:30px 28px 34px;
+    display:flex;
+    flex-direction:column;
+  }
+  .section-card .num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.1em;
+    color:var(--brass);
+    margin-bottom:8px;
+  }
+  .section-card h2{
+    font-family:'Noto Serif KR', serif;
+    font-size:22px;
+    font-weight:700;
+    margin:0 0 6px;
+  }
+  .section-card .lede{
+    font-size:13.5px;
+    color:var(--ink-soft);
+    margin:0 0 22px;
+    padding-bottom:18px;
+    border-bottom:1px solid var(--line);
+  }
+  .section-card ol{
+    margin:0;
+    padding:0;
+    list-style:none;
+    counter-reset:item;
+    flex:1;
+  }
+  .section-card ol li{
+    counter-increment:item;
+    position:relative;
+    padding:0 0 20px 34px;
+  }
+  .section-card ol li:last-child{padding-bottom:0;}
+  .section-card ol li::before{
+    content:counter(item);
+    position:absolute;
+    left:0;
+    top:1px;
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    background:var(--brass-soft);
+    color:var(--brass);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    font-weight:600;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .section-card ol li .item-title{
+    display:block;
+    font-weight:600;
+    font-size:14.5px;
+    color:var(--ink);
+    margin-bottom:4px;
+  }
+  .section-card ol li .item-desc{
+    display:block;
+    font-size:13.5px;
+    color:var(--ink-soft);
+    line-height:1.6;
+  }
+
+  /* ===== Timeline strip ===== */
+  .timeline{
+    margin-top:44px;
+    background:var(--paper-raised);
+    border:1px solid var(--line);
+    border-radius:3px;
+    padding:22px 28px;
+    display:flex;
+    align-items:center;
+    gap:18px;
+    flex-wrap:wrap;
+  }
+  .timeline .label{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11.5px;
+    letter-spacing:0.1em;
+    color:var(--brass);
+    white-space:nowrap;
+  }
+  .timeline .flow{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+    font-size:13.5px;
+    color:var(--ink);
+  }
+  .timeline .flow span.step{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:6px 14px;
+  }
+  .timeline .flow span.arrow{
+    color:var(--ink-soft);
+  }
+
+  /* ===== Quote / Seal ===== */
+  .quote-block{
+    margin-top:60px;
+    position:relative;
+    display:grid;
+    grid-template-columns:auto 1fr;
+    gap:30px;
+    align-items:center;
+    background:linear-gradient(180deg, var(--paper-raised), var(--paper));
+    border:1px solid var(--line);
+    border-radius:3px;
+    padding:40px 36px;
+  }
+  @media (max-width:640px){
+    .quote-block{grid-template-columns:1fr; text-align:center;}
+    .seal{margin:0 auto;}
+  }
+  .seal{
+    width:96px;
+    height:96px;
+    border-radius:50%;
+    border:2.5px solid var(--seal);
+    color:var(--seal);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-family:'Noto Serif KR', serif;
+    font-weight:900;
+    font-size:15px;
+    line-height:1.3;
+    letter-spacing:0.05em;
+    transform:rotate(-8deg);
+    flex-shrink:0;
+    position:relative;
+  }
+  .seal::before{
+    content:"";
+    position:absolute;
+    inset:6px;
+    border:1px solid var(--seal);
+    border-radius:50%;
+    opacity:0.55;
+  }
+  blockquote{
+    margin:0;
+    font-family:'Noto Serif KR', serif;
+    font-size:18px;
+    line-height:1.75;
+    color:var(--ink);
+    font-weight:500;
+  }
+  blockquote::before{
+    content:"“";
+    color:var(--seal);
+    font-size:26px;
+    font-weight:700;
+    margin-right:2px;
+  }
+  blockquote::after{
+    content:"”";
+    color:var(--seal);
+    font-size:26px;
+    font-weight:700;
+    margin-left:2px;
+  }
+  .quote-attr{
+    display:block;
+    margin-top:14px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    color:var(--ink-soft);
+  }
+
+  /* ===== Footer ===== */
+  footer{
+    margin-top:56px;
+    padding-top:22px;
+    border-top:1px solid var(--line);
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:12px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    color:var(--ink-soft);
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="masthead">
+    <div class="org"><strong>행정안전부</strong> · 지방인사제도과</div>
+    <div class="doc-id">코드 <span class="code">260511</span><br>발표일 2026-05-11</div>
+  </div>
+
+  <div class="hero">
+    <div class="eyebrow">입법예고 · 인사교류 / 채용제도</div>
+    <h1>공무원 인사교류 활성화 및 채용제도 개선 입법예고</h1>
+
+    <div class="highlight-box">
+      <ul>
+        <li><strong>핵심 인사교류 직위·민간기업 전담공무원</strong> 대상 승진 소요 연수 최대 1년 단축</li>
+        <li>1년 이상 우수 근무자 <strong>특별승진</strong> 부여, 근무성적 '우' 이상·성과급 'A' 이상 의무 보장</li>
+        <li>2027년부터 8급 공채 한국사를 <strong>'한국사능력검정시험(3급 이상)'</strong>으로 대체</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-card">
+      <div class="num">SECTION 01</div>
+      <h2>① 인사 인센티브</h2>
+      <p class="lede">파격적인 승진·평가 인센티브로 교류 참여자에게 실질적 보상 체계를 마련한다.</p>
+      <ol>
+        <li>
+          <span class="item-title">승진 소요 연수 단축</span>
+          <span class="item-desc">교류 기간의 절반을 최대 1년 범위 내에서 승진 소요 연수에서 감면</span>
+        </li>
+        <li>
+          <span class="item-title">특별승진 기회 부여</span>
+          <span class="item-desc">해당 직위 1년 이상 근무·우수 성과자에게 특별승진 기회 부여</span>
+        </li>
+        <li>
+          <span class="item-title">대우공무원 혜택 확대</span>
+          <span class="item-desc">교류 기간 경력 100% 단축 혜택을 민간기업 전담공무원까지 확대 적용</span>
+        </li>
+        <li>
+          <span class="item-title">평가·성과급 보장</span>
+          <span class="item-desc">근무성적평정 최소 '우', 성과급 최소 'A' 의무 보장, 특별성과가산금 지급 근거 마련</span>
+        </li>
+      </ol>
+    </div>
+
+    <div class="section-card">
+      <div class="num">SECTION 02</div>
+      <h2>② 채용제도 개선</h2>
+      <p class="lede">수험생 부담을 완화하고 우수 인재 채용 기회를 넓힌다.</p>
+      <ol>
+        <li>
+          <span class="item-title">8급 한국사 과목 대체</span>
+          <span class="item-desc">2027년부터 8급 공채 한국사를 9급과 동일하게 한국사능력검정시험(3급 이상)으로 대체</span>
+        </li>
+        <li>
+          <span class="item-title">경력 단축 및 직급 확대</span>
+          <span class="item-desc">특정 분야 경채 필요 경력 최대 1년 단축, 우수 인재 추천채용제 대상 7급까지 확대</span>
+        </li>
+        <li>
+          <span class="item-title">취약 청년 공직 진출 지원</span>
+          <span class="item-desc">9급 저소득층 구분모집에 자립준비청년·보호기간 연장청년 신규 추가, 자격 유지 기간 2년→1년 완화</span>
+        </li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="timeline">
+    <div class="label">시행 일정</div>
+    <div class="flow">
+      <span class="step">5.11(월) 입법예고 시작</span>
+      <span class="arrow">→</span>
+      <span class="step">6.10(화) 입법예고 종료</span>
+      <span class="arrow">→</span>
+      <span class="step">규제심사·법제처 심사</span>
+      <span class="arrow">→</span>
+      <span class="step">2026년 하반기 공포·시행</span>
+    </div>
+  </div>
+
+  <div class="quote-block">
+    <div class="seal">장관<br>발언</div>
+    <div>
+      <blockquote>이번 조치는 프로젝트 기반 인사교류를 통해 대규모 국책사업 등에 참여하는 공무원에게 파격적인 인센티브를 부여해 보다 성공적인 사업 추진을 돕기 위한 것이며, 앞으로도 공직사회의 개방성을 확대하고 활력을 제고할 수 있도록 지방인사제도를 적극적으로 개선해 나가겠다</blockquote>
+      <span class="quote-attr">— 윤호중 행정안전부 장관</span>
+    </div>
+  </div>
+
+  <footer>
+    <span>담당자 · 지방인사제도과 김정민 (044-205-3347)</span>
+    <span>행정안전부 보도자료 · 260511</span>
+  </footer>
+
+</div>
+</body>
+</html>
